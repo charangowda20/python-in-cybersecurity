@@ -6,7 +6,7 @@ length = len(password) >=8
 uppercase = re.search(r"[A-Z]",password)
 lowercase = re.search(r"[a-z]",password)
 digits = re.search(r"[0-9]",password)
-special = re.search(r"^A-Za-z0-9",password)
+special = re.search(r"[^A-Za-z0-9]",password)
 
 # score counting
 score = sum([
