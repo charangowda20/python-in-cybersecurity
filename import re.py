@@ -1,4 +1,5 @@
 import re
+
 password = input("enter your password: ")
 length = len(password) >= 8
 uppercase = re.search(r"[A-Z]",password)
